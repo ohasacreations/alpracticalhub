@@ -1,0 +1,10 @@
+{
+  "title": "Blink LED",
+  "components": [
+    "Arduino UNO; 1",
+    "Breadboard; 1",
+    "Jumper wires; 5",
+    "LED; 1",
+    "220Ω resistor; 1"
+  ]
+}

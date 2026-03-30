@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--(a)-->
+    <table border=1>
+        <tr> <th>Designation</th> <th> Contact Telephone Numbers </th> </tr>
+        <tr> <td rowspan=2> Principal</td> <td> 061-2223211 </td> </tr>
+        <tr> <td> 067-5557772</td> </tr>
+        <tr> <td> Vice Principal</td> <td> 061-5557771 </td> </tr>
+        <tr> <td colspan=2> Common Phone Number: 019-2233445</td> </tr>
+    </table>
+
+    <!--(b)-->
+    <h1 style="color:blue;text-align:center"> Introduction to Cascading Style   Sheets</h1>
+    <h2 style="color:blue"> CSS can be applied to html documents in three different ways.</h2>
+
+    <!--(c)-->
+    <h3>Registration for Examination</h3>
+<form action="process.php" method="post">
+  <div>
+    Student Name: <input type="text" name="name">
+  </div>
+  <p>
+  <div>
+    Select Examination Module: <p>
+    <input type="checkbox" name="module[]" value="ICT"/>ICT<br>
+    <input type="checkbox" name="module[]" value="English"/>English<br>
+    <input type="checkbox" name="module[]" value="IQ"/>IQ<br>
+  </div>
+  <br>
+  <div>
+    Preferred Medium:
+    <input type="radio" name="language" value="Sinhala"/>Sinhala
+    <input type="radio" name="language" value="Tamil"/>Tamil
+    <input type="radio" name="language" value="English"/>English
+  </div>
+  <div>
+    <br>
+    Select Test Center:
+    <select name="Center">
+      <option value="Colombo" selected>Colombo</option>
+      <option value="Matara">Matara</option>
+      <option value="Jaffna">Jaffna</option>
+    </select>
+  </div>
+  <br>
+  <input type="submit" name="submit" value="Submit">
+</form>
+
+
+
+</body>
+</html>

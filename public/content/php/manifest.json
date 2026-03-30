@@ -1,0 +1,31 @@
+{
+  "language": "php",
+  "displayName": "PHP",
+  "description": "Server-side scripting",
+  "years": [
+    {
+      "id": "Connect",
+      "title": "Connecting PHP to MySQL",
+      "folder": "connect",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    },
+       {
+      "id": "Create DB",
+      "title": "Create a MySQL Database",
+      "folder": "create",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    },
+     {
+      "id": "Table",
+      "title": "MySQL Create Table Database",
+      "folder": "table",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "AutoLight (using LDR)",
+  "components": [
+    "Arduino UNO; 1",
+    "Breadboard; 1",
+    "Jumper wires; 5",
+    "LDR; 1",
+    "220Ω resistor; 1",
+    "10Ω resistor; 1",
+    "LED; 1"
+  ]
+}

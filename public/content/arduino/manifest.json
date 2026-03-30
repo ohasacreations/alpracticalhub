@@ -1,0 +1,51 @@
+{
+  "language": "arduino",
+  "displayName": "Arduino",
+  "description": "Hardware programming and circuits",
+  "years": [
+    {
+      "id": "blink-led",
+      "title": "Blink LED",
+      "folder": "blink-led",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "code.ino",
+      "componentsFile": "components.json",
+      "schematicImage": "schematic.png",
+      "algorithmImage": "algorithm.png"
+    },
+    {
+      "id": "auto-light",
+      "title": "AutoLight (using LDR)",
+      "folder": "auto-light",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "code.ino",
+      "componentsFile": "components.json",
+      "schematicImage": "schematic.png",
+      "algorithmImage": "algorithm.png"
+    },
+    {
+      "id": "auto-fan",
+      "title": "Auto Fan (using LM35)",
+      "folder": "auto-fan",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "code.ino",
+      "componentsFile": "components.json",
+      "schematicImage": "schematic.png",
+      "algorithmImage": "algorithm.png"
+    },
+    {
+      "id": "door-alarm",
+      "title": "Door-Alarm (magnetic switch)",
+      "folder": "door-alarm",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "code.ino",
+      "componentsFile": "components.json",
+      "schematicImage": "schematic.png",
+      "algorithmImage": "algorithm.png"
+    }
+  ]
+}

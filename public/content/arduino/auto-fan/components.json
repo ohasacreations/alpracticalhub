@@ -1,0 +1,13 @@
+{
+  "title": "Auto Fan (using LM35)",
+  "components": [
+    "Arduino UNO; 1",
+    "Breadboard; 1",
+    "Jumper wires; 5",
+    "LM35 Temperature Sensor; 1",
+    "9 Volts DC Motor; 1",
+    "BC547 Transistor; 1",
+    "1kΩ Resistor; 1",
+    "1N4001 Rectifier Diode; 1"
+  ]
+}

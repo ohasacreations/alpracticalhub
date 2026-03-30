@@ -1,0 +1,11 @@
+{
+  "title": "Door-Alarm (magnetic switch)",
+  "components": [
+    "Arduino UNO; 1",
+    "Breadboard; 1",
+    "Jumper wires; 5",
+    "Magnetic/Reed Switch; 1",
+    "Piezo Buzzer; 1",
+    "10kΩ Resistor; 1"
+  ]
+}
