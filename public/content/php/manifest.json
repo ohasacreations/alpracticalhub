@@ -26,6 +26,38 @@
       "questionFile": "question.md",
       "bg": "bg.jpg",
       "codeFile": "examples.php"
+    },
+    {
+      "id": "Insert",
+      "title": "Insert Data Into MySQL Database",
+      "folder": "insert",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    },
+    {
+      "id": "Select",
+      "title": "Select Data From MySQL Database",
+      "folder": "select",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    },
+    {
+      "id": "Update",
+      "title": "Update Data In a MySQL Table",
+      "folder": "update",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
+    },
+        {
+      "id": "Delete",
+      "title": "Delete Data From a MySQL Table",
+      "folder": "delete",
+      "questionFile": "question.md",
+      "bg": "bg.jpg",
+      "codeFile": "examples.php"
     }
   ]
 }
